@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20213f">
+  <title>Riddle Me This! 🧠</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100dvh;
+      display: grid; place-items: center; padding: 20px;
+      background: radial-gradient(ellipse at top, #383962, #17182e 75%);
+      color: #fff; font-family: system-ui, sans-serif; text-align: center;
+    }
+    main { width: min(100%, 520px); }
+    .mascot { font-size: 3rem; }
+    h1 { margin: 8px 0; color: #f4d57d; font-size: clamp(2rem, 7vw, 3rem); }
+    .subtitle, footer, #progress { color: #c4c6df; }
+    .riddle-card {
+      margin: 24px 0 16px; padding: 28px 20px; min-height: 180px;
+      display: grid; place-items: center; background: #303253;
+      border: 1px solid #47496e; border-radius: 22px;
+      box-shadow: 0 12px 30px #0003;
+    }
+    #question { font-size: clamp(1.35rem, 5vw, 1.8rem); font-weight: 650; line-height: 1.45; margin: 0; }
+    #answer-area { min-height: 96px; display: grid; align-items: center; margin-bottom: 12px; }
+    #answer { color: #a6e3b5; font-size: 1.35rem; font-weight: 650; margin: 10px 0; }
+    button { width: 100%; padding: 16px; font: inherit; font-size: 1.1rem; font-weight: 700; border-radius: 14px; cursor: pointer; }
+    button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    button:disabled { opacity: .5; cursor: default; }
+    #reveal { background: transparent; color: white; border: 2px solid #7779a6; }
+    #next { background: #f4d57d; color: #25243c; border: 2px solid #f4d57d; }
+    button:not(:disabled):active { transform: scale(.98); }
+    #progress { font-size: .9rem; margin: 16px 0; }
+    .track { height: 5px; background: #47496e; border-radius: 10px; overflow: hidden; }
+    #bar { height: 100%; width: 0; background: #a6e3b5; transition: width .2s; }
+    footer { margin-top: 30px; font-size: .8rem; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) { #bar { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mascot" aria-hidden="true">🧠</div>
+    <h1>Riddle Me This!</h1>
+    <div class="subtitle">Can you crack it?</div>
+    <div class="riddle-card"><p id="question" aria-live="polite">Loading riddles…</p></div>
+    <div id="answer-area">
+      <button id="reveal" disabled>💡 Reveal answer</button>
+      <p id="answer" aria-live="polite" hidden></p>
+    </div>
+    <button id="next" disabled>Next riddle →</button>
+    <p id="progress"></p>
+    <div class="track" aria-hidden="true"><div id="bar"></div></div>
+    <footer>Made with ❤️ by Squiggledoctopus 🐙</footer>
+  </main>
+  <script>
+    const question = document.getElementById('question');
+    const answer = document.getElementById('answer');
+    const reveal = document.getElementById('reveal');
+    const next = document.getElementById('next');
+    const progress = document.getElementById('progress');
+    const bar = document.getElementById('bar');
+    let riddles = [], deck = [], index = 0;
+
+    // Fisher-Yates shuffle: each riddle appears once per round.
+    function shuffle(items) {
+      const result = [...items];
+      for (let i = result.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [result[i], result[j]] = [result[j], result[i]];
+      }
+      return result;
+    }
+
+    function startRound(previous) {
+      deck = shuffle(riddles);
+      if (deck.length > 1 && deck[0] === previous) {
+        [deck[0], deck[1]] = [deck[1], deck[0]];
+      }
+      index = 0;
+      showRiddle();
+    }
+
+    function showRiddle() {
+      question.textContent = deck[index].question;
+      answer.textContent = deck[index].answer;
+      answer.hidden = true;
+      reveal.hidden = false;
+      reveal.disabled = false;
+      next.disabled = false;
+      next.textContent = index === deck.length - 1 ? 'New round ↻' : 'Next riddle →';
+      progress.textContent = `Riddle ${index + 1} of ${deck.length}`;
+      bar.style.width = `${100 * (index + 1) / deck.length}%`;
+    }
+
+    reveal.addEventListener('click', () => {
+      answer.hidden = false;
+      reveal.hidden = true;
+      next.focus({ preventScroll: true });
+    });
+
+    next.addEventListener('click', () => {
+      if (index + 1 === deck.length) startRound(deck[index]);
+      else { index++; showRiddle(); }
+    });
+
+    async function init() {
+      try {
+        const response = await fetch('./riddles.json');
+        if (!response.ok) throw new Error('Could not load riddles');
+        riddles = await response.json();
+        if (!Array.isArray(riddles) || !riddles.length ||
+            !riddles.every(r => typeof r.question === 'string' && typeof r.answer === 'string')) {
+          throw new Error('Invalid riddle collection');
+        }
+        startRound();
+      } catch (error) {
+        question.textContent = 'Oops! Could not load the riddles.';
+        progress.textContent = 'Try refreshing, or use a local web server when testing.';
+        console.error(error);
+      }
+    }
+    init();
+  </script>
+</body>
+</html>

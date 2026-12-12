@@ -1,0 +1,894 @@
+[
+  {
+    "question": "What has 13 hearts but no other organs?",
+    "answer": "A standard deck of cards."
+  },
+  {
+    "question": "What has six faces and 21 eyes but cannot see?",
+    "answer": "A standard six-sided die."
+  },
+  {
+    "question": "What can you hold in your right hand but never in your left hand?",
+    "answer": "Your left elbow."
+  },
+  {
+    "question": "What has four fingers and a thumb but isn't alive?",
+    "answer": "A glove."
+  },
+  {
+    "question": "What word becomes shorter when you add two letters to it?",
+    "answer": "Short (add “er”)."
+  },
+  {
+    "question": "What gets wetter the more it dries?",
+    "answer": "A towel."
+  },
+  {
+    "question": "What has keys but no locks, space but no room, and an Enter key but no door?",
+    "answer": "A keyboard."
+  },
+  {
+    "question": "What has a neck but no head, and wears a cap?",
+    "answer": "A bottle."
+  },
+  {
+    "question": "What has a bed but never sleeps, and a mouth but never eats?",
+    "answer": "A river."
+  },
+  {
+    "question": "What can travel around the world while staying in one corner of an envelope?",
+    "answer": "A stamp."
+  },
+  {
+    "question": "What goes up but never comes down?",
+    "answer": "Your age."
+  },
+  {
+    "question": "What has many teeth but cannot bite?",
+    "answer": "A comb."
+  },
+  {
+    "question": "What can you break without touching it?",
+    "answer": "A promise."
+  },
+  {
+    "question": "What has one eye but cannot see and pulls a thread behind it?",
+    "answer": "A needle."
+  },
+  {
+    "question": "What has hands and a face but no arms or legs?",
+    "answer": "A clock."
+  },
+  {
+    "question": "What belongs to you but is used more often by other people?",
+    "answer": "Your name."
+  },
+  {
+    "question": "What can fill a room without taking up space?",
+    "answer": "Light."
+  },
+  {
+    "question": "The more you take, the more you leave behind. What are they?",
+    "answer": "Footsteps."
+  },
+  {
+    "question": "What has cities but no houses, forests but no trees, and rivers but no water?",
+    "answer": "A map."
+  },
+  {
+    "question": "What begins with T, ends with T and has tea inside?",
+    "answer": "A teapot."
+  },
+  {
+    "question": "What building has the most stories?",
+    "answer": "A library."
+  },
+  {
+    "question": "What has a head and a tail but no body?",
+    "answer": "A coin."
+  },
+  {
+    "question": "What has a bark but cannot bite or wag its tail?",
+    "answer": "A tree."
+  },
+  {
+    "question": "What can run out without ever having legs?",
+    "answer": "Time."
+  },
+  {
+    "question": "What kind of band never plays music but can stretch?",
+    "answer": "A rubber band."
+  },
+  {
+    "question": "What can you catch but not throw?",
+    "answer": "A cold."
+  },
+  {
+    "question": "What goes through towns and over hills but never moves?",
+    "answer": "A road."
+  },
+  {
+    "question": "What has holes all over but can still hold water?",
+    "answer": "A sponge."
+  },
+  {
+    "question": "What has an ear but cannot hear, and grows in a field?",
+    "answer": "Corn."
+  },
+  {
+    "question": "What is full of words but never speaks?",
+    "answer": "A book."
+  },
+  {
+    "question": "What has branches but no leaves, and keeps your money?",
+    "answer": "A bank."
+  },
+  {
+    "question": "What is always in front of you but cannot be seen?",
+    "answer": "The future."
+  },
+  {
+    "question": "What is so fragile that saying its name breaks it?",
+    "answer": "Silence."
+  },
+  {
+    "question": "What goes up and down but stays in the same place?",
+    "answer": "A staircase."
+  },
+  {
+    "question": "What has legs but never walks, and holds your dinner?",
+    "answer": "A table."
+  },
+  {
+    "question": "What gets bigger the more you take away from it?",
+    "answer": "A hole."
+  },
+  {
+    "question": "What has a ring but no finger and can wake you up?",
+    "answer": "An alarm clock."
+  },
+  {
+    "question": "What is orange and sounds like a parrot?",
+    "answer": "A carrot (it rhymes with parrot)."
+  },
+  {
+    "question": "What kind of room has no doors or windows and grows in the ground?",
+    "answer": "A mushroom."
+  },
+  {
+    "question": "What has a tongue but cannot taste, and is tied with laces?",
+    "answer": "A shoe."
+  },
+  {
+    "question": "What can be cracked, made, told and played?",
+    "answer": "A joke."
+  },
+  {
+    "question": "What has a spine but no bones?",
+    "answer": "A book."
+  },
+  {
+    "question": "What comes down from clouds but never climbs back up as falling drops?",
+    "answer": "Rain."
+  },
+  {
+    "question": "What has a bottom at the top?",
+    "answer": "Your legs."
+  },
+  {
+    "question": "What has four wheels and flies?",
+    "answer": "A rubbish truck."
+  },
+  {
+    "question": "What can you make that nobody, including you, can see?",
+    "answer": "A noise."
+  },
+  {
+    "question": "What gets sharper the more you use it to solve puzzles?",
+    "answer": "Your mind."
+  },
+  {
+    "question": "What has a crown but isn't a king and grows in the tropics?",
+    "answer": "A pineapple."
+  },
+  {
+    "question": "What kind of coat is always put on wet?",
+    "answer": "A coat of paint."
+  },
+  {
+    "question": "What can you hear but not touch or see?",
+    "answer": "A sound."
+  },
+  {
+    "question": "What is not alive, needs oxygen, and dies when you pour water on it?",
+    "answer": "A fire."
+  },
+  {
+    "question": "What runs around a garden without moving?",
+    "answer": "A fence."
+  },
+  {
+    "question": "What is easy to lift but hard to throw very far, even on a calm day?",
+    "answer": "A feather."
+  },
+  {
+    "question": "What has twelve inches but no toes?",
+    "answer": "A foot-long ruler."
+  },
+  {
+    "question": "What has a head, a foot and four legs?",
+    "answer": "A bed."
+  },
+  {
+    "question": "What goes in the water black and comes out red when cooked?",
+    "answer": "A lobster."
+  },
+  {
+    "question": "What has a lid but no box, and helps you sleep?",
+    "answer": "An eyelid."
+  },
+  {
+    "question": "What has roots that nobody sees, is taller than trees, and never grows?",
+    "answer": "A mountain."
+  },
+  {
+    "question": "What can you serve but never eat at Wimbledon?",
+    "answer": "A tennis ball."
+  },
+  {
+    "question": "What can jump higher than a house?",
+    "answer": "Anything that can jump — houses cannot jump!"
+  },
+  {
+    "question": "What has to be broken before you can use it in a cake?",
+    "answer": "An egg."
+  },
+  {
+    "question": "What has a horn but doesn't honk, and lives in Africa or Asia?",
+    "answer": "A rhinoceros."
+  },
+  {
+    "question": "What has a thousand needles but cannot sew and grows in dry places?",
+    "answer": "A cactus."
+  },
+  {
+    "question": "What is bought by the yard but worn by the foot?",
+    "answer": "Carpet."
+  },
+  {
+    "question": "What can go through glass without breaking it?",
+    "answer": "Light."
+  },
+  {
+    "question": "What flies without wings and seems to go faster when you're having fun?",
+    "answer": "Time."
+  },
+  {
+    "question": "What has a trunk but never packs a suitcase?",
+    "answer": "An elephant."
+  },
+  {
+    "question": "What has a little cap and a shell, and can grow into a mighty oak?",
+    "answer": "An acorn."
+  },
+  {
+    "question": "What has a handle but no door, and holds a hot drink?",
+    "answer": "A mug."
+  },
+  {
+    "question": "What is always coming but never arrives?",
+    "answer": "Tomorrow."
+  },
+  {
+    "question": "What goes from Z to A in English?",
+    "answer": "A zebra (the word starts with Z and ends with A)."
+  },
+  {
+    "question": "What is at the end of a rainbow?",
+    "answer": "The letter W."
+  },
+  {
+    "question": "What is in the middle of nowhere?",
+    "answer": "The letter H."
+  },
+  {
+    "question": "What is at the beginning of eternity, the end of time, and the beginning of every end?",
+    "answer": "The letter E."
+  },
+  {
+    "question": "What letter appears once in a minute, twice in a moment and never in a thousand years?",
+    "answer": "M."
+  },
+  {
+    "question": "What letter is a question?",
+    "answer": "Y (why)."
+  },
+  {
+    "question": "What letter is a drink?",
+    "answer": "T (tea)."
+  },
+  {
+    "question": "What letter is an insect?",
+    "answer": "B (bee)."
+  },
+  {
+    "question": "What English word has three consecutive double letters?",
+    "answer": "Bookkeeper."
+  },
+  {
+    "question": "What five-letter word sounds the same when you remove its last four letters?",
+    "answer": "Queue."
+  },
+  {
+    "question": "Which word is spelled incorrectly in every dictionary?",
+    "answer": "Incorrectly."
+  },
+  {
+    "question": "What starts with E, ends with E, and usually contains just one letter?",
+    "answer": "An envelope."
+  },
+  {
+    "question": "What is the longest word in the dictionary if you measure the distance between its first and last letters?",
+    "answer": "Smiles — there is a mile between the two S's."
+  },
+  {
+    "question": "What word contains all five standard vowels in alphabetical order?",
+    "answer": "Facetious (also abstemious)."
+  },
+  {
+    "question": "What starts with P, ends with E and has thousands of letters inside?",
+    "answer": "A post office."
+  },
+  {
+    "question": "Which number has its letters in alphabetical order?",
+    "answer": "Forty."
+  },
+  {
+    "question": "Which single-digit number has as many letters as its value?",
+    "answer": "Four."
+  },
+  {
+    "question": "What comes once in a year, twice in a week, and never in a day?",
+    "answer": "The letter E."
+  },
+  {
+    "question": "What has four letters, sometimes has nine letters, but never has five letters. Is this true?",
+    "answer": "Yes! “What” has four, “sometimes” has nine, and “never” has five."
+  },
+  {
+    "question": "What word meaning a medieval warrior is pronounced the same after removing its first letter?",
+    "answer": "Knight becomes night."
+  },
+  {
+    "question": "What is the difference between here and there?",
+    "answer": "The letter T."
+  },
+  {
+    "question": "Which word can mean a small number of pages, or the act of leaving a place?",
+    "answer": "Leaves (pages of a book, or departs)."
+  },
+  {
+    "question": "What has a capital but no money, and a border but no fence?",
+    "answer": "A country."
+  },
+  {
+    "question": "If you have three apples and take away two, how many do you have?",
+    "answer": "Two — the ones you took."
+  },
+  {
+    "question": "A farmer has 17 sheep. All but nine run away. How many are left?",
+    "answer": "Nine."
+  },
+  {
+    "question": "How many months have 28 days?",
+    "answer": "All twelve."
+  },
+  {
+    "question": "How many times can you subtract 5 from 25?",
+    "answer": "Once — after that you are subtracting from 20."
+  },
+  {
+    "question": "If two's company and three's a crowd, what are four and five?",
+    "answer": "Nine."
+  },
+  {
+    "question": "If you overtake the person in second place in a race, what place are you in?",
+    "answer": "Second place."
+  },
+  {
+    "question": "You are running a race. Can you overtake the person in last place without lapping anyone?",
+    "answer": "No — you would have to be behind the last person."
+  },
+  {
+    "question": "A rooster lays an egg on a sloping roof. Which way does it roll?",
+    "answer": "Neither — roosters don't lay eggs."
+  },
+  {
+    "question": "An electric train is travelling north. The wind blows south. Which way does the smoke go?",
+    "answer": "There is no smoke from an electric train."
+  },
+  {
+    "question": "A plane lands on the border between Ireland and Northern Ireland. Where do they bury the survivors?",
+    "answer": "They don't bury survivors."
+  },
+  {
+    "question": "What weighs more: a kilogram of feathers or a kilogram of bricks?",
+    "answer": "They weigh the same."
+  },
+  {
+    "question": "You have six eggs. You break two, fry those two and eat them. How many eggs remain?",
+    "answer": "Four."
+  },
+  {
+    "question": "How can you drop a raw egg onto a concrete floor without cracking the floor?",
+    "answer": "Just drop it — the concrete floor is unlikely to crack."
+  },
+  {
+    "question": "A doctor gives you three tablets and tells you to take one every half hour, starting now. How long until you've taken them all?",
+    "answer": "One hour."
+  },
+  {
+    "question": "A clock strikes six times in five seconds. At the same rate, how long to strike twelve times?",
+    "answer": "Eleven seconds — count the gaps between strikes."
+  },
+  {
+    "question": "Two fathers and two sons share three apples, one each. How?",
+    "answer": "There are three people: a grandfather, a father and a son."
+  },
+  {
+    "question": "Five children each take an apple from a basket containing five apples. One apple remains in the basket. How?",
+    "answer": "The last child takes the basket with the apple inside."
+  },
+  {
+    "question": "A girl falls off a ten-metre ladder but isn't hurt. How?",
+    "answer": "She was standing on the bottom rung."
+  },
+  {
+    "question": "A cowboy rides into town on Friday, stays three days and leaves on Friday. How?",
+    "answer": "His horse is named Friday."
+  },
+  {
+    "question": "A man walks outside in pouring rain without a hat or umbrella. Not a single hair on his head gets wet. Why?",
+    "answer": "He is bald."
+  },
+  {
+    "question": "Two children were born to the same parents at the same time on the same day and year, but they are not twins. How?",
+    "answer": "They are part of triplets (or a larger multiple birth)."
+  },
+  {
+    "question": "Before Mount Everest was discovered, what was the highest mountain above sea level?",
+    "answer": "Mount Everest — it was still there."
+  },
+  {
+    "question": "A boat is full of people, but there isn't a single person aboard. How?",
+    "answer": "Everyone aboard is married."
+  },
+  {
+    "question": "How can you stand behind your friend while your friend stands behind you?",
+    "answer": "Stand back to back."
+  },
+  {
+    "question": "What can you put between 7 and 8 to make a number greater than 7 but less than 8?",
+    "answer": "A decimal point: 7.8."
+  },
+  {
+    "question": "If five machines make five toys in five minutes, how long do 100 identical machines take to make 100 toys?",
+    "answer": "Five minutes."
+  },
+  {
+    "question": "A patch of lily pads doubles in area each day and covers a lake on day 48. When does it cover half the lake?",
+    "answer": "Day 47."
+  },
+  {
+    "question": "A bat and ball cost €1.10 together. The bat costs €1 more than the ball. How much is the ball?",
+    "answer": "5 cents."
+  },
+  {
+    "question": "Three cats catch three mice in three minutes. At the same rate, how long do 100 cats take to catch 100 mice?",
+    "answer": "Three minutes."
+  },
+  {
+    "question": "A farmer has hens and rabbits. There are ten heads and 28 legs. How many rabbits are there?",
+    "answer": "Four rabbits and six hens."
+  },
+  {
+    "question": "What three positive whole numbers give the same result when added or multiplied together?",
+    "answer": "1, 2 and 3."
+  },
+  {
+    "question": "Using only addition, how can eight 8s make 1,000?",
+    "answer": "888 + 88 + 8 + 8 + 8."
+  },
+  {
+    "question": "What is the next number: 1, 1, 2, 3, 5, 8, 13?",
+    "answer": "21 — add the previous two numbers."
+  },
+  {
+    "question": "What is the next number: 2, 3, 5, 7, 11, 13?",
+    "answer": "17 — the next prime number."
+  },
+  {
+    "question": "What is the next number: 1, 4, 9, 16, 25?",
+    "answer": "36 — the square numbers."
+  },
+  {
+    "question": "What is the next letter: O, T, T, F, F, S, S, E, N?",
+    "answer": "T — the first letters of one through ten."
+  },
+  {
+    "question": "What is the next letter: J, F, M, A, M, J, J, A, S, O, N?",
+    "answer": "D — the months of the year."
+  },
+  {
+    "question": "What is the next letter: M, T, W, T, F, S?",
+    "answer": "S — the days of the week."
+  },
+  {
+    "question": "A square has four corners. If you cut off one corner with a straight cut that crosses two sides, how many corners remain on the larger piece?",
+    "answer": "Five."
+  },
+  {
+    "question": "If you throw a white stone into the Red Sea, what does it become?",
+    "answer": "Wet."
+  },
+  {
+    "question": "How do you make a line shorter without erasing any of it?",
+    "answer": "Draw a longer line next to it."
+  },
+  {
+    "question": "What can you make in the side of a wooden box to make the box lighter?",
+    "answer": "A hole."
+  },
+  {
+    "question": "You enter a dark room with one match, a candle and an oil lamp. What do you light first?",
+    "answer": "The match."
+  },
+  {
+    "question": "A bus driver goes the wrong way down a one-way street, past a police officer. Why isn't the driver stopped?",
+    "answer": "The bus driver is walking."
+  },
+  {
+    "question": "What is black when you buy it, red when you use it, and grey when you throw it away?",
+    "answer": "Charcoal."
+  },
+  {
+    "question": "What has a neck and two arms but no head or hands?",
+    "answer": "A shirt."
+  },
+  {
+    "question": "What goes all the way around a tree without moving?",
+    "answer": "Its bark."
+  },
+  {
+    "question": "What do you call a bear with no teeth?",
+    "answer": "A gummy bear."
+  },
+  {
+    "question": "What can you find in the sea and in the alphabet?",
+    "answer": "The letter C."
+  },
+  {
+    "question": "What kind of tree can you carry in your hand?",
+    "answer": "A palm."
+  },
+  {
+    "question": "What kind of key has long ears and four legs?",
+    "answer": "A donkey."
+  },
+  {
+    "question": "What is the centre of gravity?",
+    "answer": "The letter V."
+  },
+  {
+    "question": "What can you keep after giving it to somebody?",
+    "answer": "Your word."
+  },
+  {
+    "question": "What is white when dirty and black when clean?",
+    "answer": "A blackboard."
+  },
+  {
+    "question": "What has a mouth, but cannot speak, and may erupt?",
+    "answer": "A volcano."
+  },
+  {
+    "question": "What has a lot of needles, but no thread, and stays green in winter?",
+    "answer": "A pine tree."
+  },
+  {
+    "question": "What is lighter than a feather, but even a strong person cannot hold it for very long?",
+    "answer": "Their breath."
+  },
+  {
+    "question": "What has a point but no opinion, and gets shorter when you sharpen it?",
+    "answer": "A pencil."
+  },
+  {
+    "question": "What has a lock but no key, and grows on your head?",
+    "answer": "A lock of hair."
+  },
+  {
+    "question": "What has a foot and a stem but no roots, and is used at dinner?",
+    "answer": "A wine glass."
+  },
+  {
+    "question": "What kind of cup cannot hold water?",
+    "answer": "A cupcake."
+  },
+  {
+    "question": "What has a jacket but never wears clothes, and can be baked?",
+    "answer": "A potato."
+  },
+  {
+    "question": "What kind of bow cannot be tied or shot?",
+    "answer": "A rainbow."
+  },
+  {
+    "question": "What has wings but isn't a bird, and flies only when you hold a string?",
+    "answer": "A kite."
+  },
+  {
+    "question": "What can you see in the water but cannot get wet?",
+    "answer": "Your reflection."
+  },
+  {
+    "question": "What follows you in sunlight but disappears in darkness?",
+    "answer": "Your shadow."
+  },
+  {
+    "question": "What comes out at night, has no batteries, and changes shape during the month?",
+    "answer": "The Moon (its apparent shape changes)."
+  },
+  {
+    "question": "What runs in a kitchen sink but never gets tired?",
+    "answer": "Water from the tap."
+  },
+  {
+    "question": "What has no beginning or end and is perfectly round?",
+    "answer": "A circle."
+  },
+  {
+    "question": "What kind of lion never roars and grows in a lawn?",
+    "answer": "A dandelion."
+  },
+  {
+    "question": "What kind of dog never barks and comes in a bun?",
+    "answer": "A hot dog."
+  },
+  {
+    "question": "What kind of mouse never eats cheese and sits beside your keyboard?",
+    "answer": "A computer mouse."
+  },
+  {
+    "question": "What kind of table has no legs and contains elements?",
+    "answer": "The periodic table."
+  },
+  {
+    "question": "What kind of bridge can you find on a person's face?",
+    "answer": "The bridge of their nose."
+  },
+  {
+    "question": "What kind of ball is found in your eye?",
+    "answer": "An eyeball."
+  },
+  {
+    "question": "What has a bill but never pays for anything, and can swim?",
+    "answer": "A duck."
+  },
+  {
+    "question": "What has buttons but no shirt, and can change the TV channel?",
+    "answer": "A remote control."
+  },
+  {
+    "question": "What has a board but no nails, and a king who cannot leave it?",
+    "answer": "A chessboard."
+  },
+  {
+    "question": "What moves diagonally on a chessboard but never changes square colour?",
+    "answer": "A bishop."
+  },
+  {
+    "question": "What can jump over other pieces on a chessboard?",
+    "answer": "A knight."
+  },
+  {
+    "question": "What kind of square has 64 squares inside it?",
+    "answer": "A chessboard."
+  },
+  {
+    "question": "What has pockets but cannot wear trousers, and has balls rolling on it?",
+    "answer": "A pool table."
+  },
+  {
+    "question": "What gets smaller every time it takes a bath?",
+    "answer": "A bar of soap."
+  },
+  {
+    "question": "What gets shorter as it grows older and gives light?",
+    "answer": "A candle."
+  },
+  {
+    "question": "What goes in hard and comes out soft when boiled, and is a favourite with tomato sauce?",
+    "answer": "Pasta."
+  },
+  {
+    "question": "What goes in soft and comes out hard when baked, and can be sliced?",
+    "answer": "Bread dough."
+  },
+  {
+    "question": "What is at the very end of everything?",
+    "answer": "The letter G."
+  },
+  {
+    "question": "What has a hole in the middle, is usually round, and can be sliced and toasted for breakfast?",
+    "answer": "A bagel."
+  },
+  {
+    "question": "What has a hole at each end and can carry water from a tap to your garden?",
+    "answer": "A hose."
+  },
+  {
+    "question": "What can be passed around a classroom without moving from your seat?",
+    "answer": "A rumour."
+  },
+  {
+    "question": "What travels faster in a vacuum than it does through water and lets you see stars?",
+    "answer": "Light."
+  },
+  {
+    "question": "What has no wings, but can fly when you throw it and return to you if thrown correctly?",
+    "answer": "A boomerang."
+  },
+  {
+    "question": "What is as big as an elephant but weighs nothing?",
+    "answer": "An elephant's shadow."
+  },
+  {
+    "question": "What do you call the space between two mountains?",
+    "answer": "A valley."
+  },
+  {
+    "question": "What do you get when you cross a snowman with a vampire?",
+    "answer": "Frostbite."
+  },
+  {
+    "question": "What do snowmen eat for breakfast?",
+    "answer": "Frosted flakes."
+  },
+  {
+    "question": "Why can't your nose be 12 inches long?",
+    "answer": "Because then it would be a foot."
+  },
+  {
+    "question": "What do you call a sleeping bull?",
+    "answer": "A bulldozer."
+  },
+  {
+    "question": "What kind of music do balloons hate?",
+    "answer": "Pop music."
+  },
+  {
+    "question": "Why did the bicycle fall over?",
+    "answer": "It was two-tired."
+  },
+  {
+    "question": "What do you call a fish with no eyes?",
+    "answer": "Fsh (remove the letter I)."
+  },
+  {
+    "question": "What do you call a dinosaur with an extensive vocabulary?",
+    "answer": "A thesaurus."
+  },
+  {
+    "question": "What kind of ship has two friends aboard?",
+    "answer": "Friendship."
+  },
+  {
+    "question": "Why did the maths book look sad?",
+    "answer": "It had too many problems."
+  },
+  {
+    "question": "What did one wall say to the other wall?",
+    "answer": "I'll meet you at the corner."
+  },
+  {
+    "question": "What did the zero say to the eight?",
+    "answer": "Nice belt!"
+  },
+  {
+    "question": "What do you call a cow that plays an instrument?",
+    "answer": "A moo-sician."
+  },
+  {
+    "question": "What kind of shoes do spies wear?",
+    "answer": "Sneakers."
+  },
+  {
+    "question": "What is the only place where today comes before yesterday?",
+    "answer": "In a dictionary."
+  },
+  {
+    "question": "What do you get if you rearrange the letters in “listen”?",
+    "answer": "Silent."
+  },
+  {
+    "question": "What word can you make from “dirty room” by rearranging its letters?",
+    "answer": "Dormitory."
+  },
+  {
+    "question": "What five-letter word reads the same forwards and backwards and means a measurement of height or a stage in a game?",
+    "answer": "Level."
+  },
+  {
+    "question": "What number reads the same upside down when written as 69 in a suitable font?",
+    "answer": "69."
+  },
+  {
+    "question": "What has a key that opens no door, and winds up a toy?",
+    "answer": "A winding key."
+  },
+  {
+    "question": "What word has a silent first letter and means a small lump tied in a rope?",
+    "answer": "Knot."
+  },
+  {
+    "question": "What can be right but never wrong when it measures exactly 90 degrees?",
+    "answer": "A right angle."
+  },
+  {
+    "question": "What word means both a large container of water and a type of armoured vehicle?",
+    "answer": "Tank."
+  },
+  {
+    "question": "What word can mean a flying animal or something used to hit a ball?",
+    "answer": "Bat."
+  },
+  {
+    "question": "What word can mean the sound a dog makes or the outer covering of a tree?",
+    "answer": "Bark."
+  },
+  {
+    "question": "What word can mean a piece of fruit or the name of a colour?",
+    "answer": "Orange."
+  },
+  {
+    "question": "What word can mean a season or a coil of metal?",
+    "answer": "Spring."
+  },
+  {
+    "question": "What word can mean something you wear on your finger or the sound of a bell?",
+    "answer": "Ring."
+  },
+  {
+    "question": "What word can mean a place where a river meets the sea or part of your face?",
+    "answer": "Mouth."
+  },
+  {
+    "question": "What word can mean a small round mark or a place on a map?",
+    "answer": "Spot."
+  },
+  {
+    "question": "What word can mean a thin piece of wood or an instruction to remain somewhere?",
+    "answer": "Stick."
+  },
+  {
+    "question": "What word can mean a part of a tree or a part of a company's organisation?",
+    "answer": "Branch."
+  },
+  {
+    "question": "What word can mean the top of a bottle or a limit on how much you can spend?",
+    "answer": "Cap."
+  },
+  {
+    "question": "What word can mean a computer input device or a small rodent?",
+    "answer": "Mouse."
+  },
+  {
+    "question": "What word can mean a sharp turn in a road or the joint in your arm?",
+    "answer": "Elbow."
+  },
+  {
+    "question": "What word can mean a small wave or a chocolate bar in Ireland and the UK?",
+    "answer": "Ripple."
+  }
+]
